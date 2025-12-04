@@ -1,8 +1,8 @@
 import * as t from '@babel/types';
-import { logger } from "./log";
-import { Result, FunctionParameterType, PropType, ReactProp, FunctionDeclaration } from "./types";
-import { extractPropsFromTypeLiteral } from './object';
-import { convertPropTreeToReactProps, extractPropType, scanPropsUsage } from './props';
+import { logger } from "./log.js";
+import { Result, FunctionParameterType, PropType, ReactProp, FunctionDeclaration } from "./types.js";
+import { extractPropsFromTypeLiteral } from './object.js';
+import { convertPropTreeToReactProps, extractPropType, scanPropsUsage } from './props.js';
 
 const log = logger("function");
 

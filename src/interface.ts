@@ -1,7 +1,7 @@
 import * as t from '@babel/types';
-import { extractPropType, getFullQualifiedName } from "./props";
-import { logger } from "./log";
-import { ReactProps, Result, TypeDeclaration } from "./types";
+import { extractPropType, getFullQualifiedName } from "./props.js";
+import { logger } from "./log.js";
+import { ReactProps, Result, TypeDeclaration } from "./types.js";
 
 const log = logger("interface")
 

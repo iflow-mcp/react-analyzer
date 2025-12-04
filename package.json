@@ -1,11 +1,15 @@
 {
-  "name": "react-analyzer",
+  "name": "@iflow-mcp/react-analyzer",
   "version": "1.0.0",
   "description": "A library to analyze React components and extract prop types",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
+  "bin": {
+    "react-analyzer": "./dist/mcp-server.js"
+  },
+  "type": "module",
   "scripts": {
-    "build": "tsc",
+    "build": "tsc && node -e \"require('fs').chmodSync('dist/mcp-server.js', '755')\"",
     "test": "for file in test/*.test.js; do node \"$file\"; done",
     "prepublishOnly": "npm run build",
     "build-demo": "esbuild src/index.ts --bundle --platform=browser --format=iife --global-name=ReactAnalyzer --outfile=demo/react-analyzer.js"
@@ -24,6 +28,7 @@
   },
   "dependencies": {
     "@babel/standalone": "^7.25.5",
-    "@babel/types": "^7.25.4"
+    "@babel/types": "^7.25.4",
+    "@modelcontextprotocol/sdk": "^0.6.0"
   }
 }

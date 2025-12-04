@@ -1,4 +1,4 @@
-export * from "./types";
+export * from "./types.js";
 import path from "path";
 import {
   ReactProps,
@@ -10,18 +10,18 @@ import {
   ReactProp,
   FunctionParameterType,
   TypeDeclaration,
-} from "./types";
-import { interfaceVisitor, typeAliasVisitor } from "./interface";
-import { defaultExportVisitor, namedExportVisitor } from "./exports";
-import { variableVisitor } from "./variables";
-import { functionVisitor } from "./functions";
-import { traverseAST } from "./parser";
-import { logger } from "./log";
+} from "./types.js";
+import { interfaceVisitor, typeAliasVisitor } from "./interface.js";
+import { defaultExportVisitor, namedExportVisitor } from "./exports.js";
+import { variableVisitor } from "./variables.js";
+import { functionVisitor } from "./functions.js";
+import { traverseAST } from "./parser.js";
+import { logger } from "./log.js";
 import {
   convertPropTreeToReactProps,
   defaultPropsVisitor,
   scanPropsUsage,
-} from "./props";
+} from "./props.js";
 
 const log = logger("index");
 

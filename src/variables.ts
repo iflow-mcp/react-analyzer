@@ -1,10 +1,10 @@
 import * as t from '@babel/types';
-import { logger } from "./log";
-import { Result, FunctionParameterType, PropType, FunctionDeclaration, ReactProps, Alias } from "./types";
-import { extractParameterType, isModuleLevel } from './functions';
-import { convertPropTreeToReactProps, extractPropType, scanPropsUsage } from './props';
-import { inferReturnType } from './functions';
-import { extractPropsFromTypeLiteral } from './object';
+import { logger } from "./log.js";
+import { Result, FunctionParameterType, PropType, FunctionDeclaration, ReactProps, Alias } from "./types.js";
+import { extractParameterType, isModuleLevel } from './functions.js';
+import { convertPropTreeToReactProps, extractPropType, scanPropsUsage } from './props.js';
+import { inferReturnType } from './functions.js';
+import { extractPropsFromTypeLiteral } from './object.js';
 
 const log = logger("variables");
 

@@ -1,6 +1,6 @@
 import * as Babel from '@babel/standalone';
 import * as t from '@babel/types';
-import { logger } from './log';
+import { logger } from './log.js';
 
 const log = logger("parser");
 

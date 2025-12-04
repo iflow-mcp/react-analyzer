@@ -1,5 +1,5 @@
 import * as t from '@babel/types';
-import { Result } from "./types";
+import { Result } from "./types.js";
 
 export function findTypeByName(result: Result, typeName: string): {
   name: string;

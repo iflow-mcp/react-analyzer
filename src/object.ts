@@ -1,7 +1,7 @@
 import * as t from '@babel/types';
 
-import { extractPropType } from "./props";
-import { ReactProps, Result } from "./types";
+import { extractPropType } from "./props.js";
+import { ReactProps, Result } from "./types.js";
 
 export function extractPropsFromTypeLiteral(result: Result, typeLiteral: t.TSTypeLiteral): ReactProps {
     const props: ReactProps = {};

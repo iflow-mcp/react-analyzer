@@ -1,6 +1,6 @@
 import * as t from '@babel/types';
-import { logger } from "./log";
-import { Result } from "./types";
+import { logger } from "./log.js";
+import { Result } from "./types.js";
 
 const log = logger("exports");
 

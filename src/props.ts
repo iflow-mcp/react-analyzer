@@ -1,7 +1,7 @@
-import { logger } from "./log";
+import { logger } from "./log.js";
 import * as t from '@babel/types';
-import { FunctionParameterType, PropType, ReactProps, ReactPropType, Result } from "./types";
-import { isModuleLevel } from "./functions";
+import { FunctionParameterType, PropType, ReactProps, ReactPropType, Result } from "./types.js";
+import { isModuleLevel } from "./functions.js";
 
 const log = logger("props")
 
